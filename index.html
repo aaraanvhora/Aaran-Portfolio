@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aaran Vhora — Frontend Developer & BSc IT Graduate. Portfolio showcasing projects, skills, and experience." />
+  <title>Aaran Vhora | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <span class="preloader-logo">AV</span>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-accent">A</span>aran<span class="logo-dot">.</span>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#certifications" class="nav-link">Certs</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="hero-gradient"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-badge reveal">
+          <i class="fa-solid fa-code"></i>
+          <span>Available for opportunities</span>
+        </div>
+        <p class="hero-greeting reveal">Hello, I'm</p>
+        <h1 class="hero-name reveal">Aaran Vhora</h1>
+        <h2 class="hero-title reveal">
+          <span id="typing-text"></span>
+          <span class="typing-cursor">|</span>
+        </h2>
+        <p class="hero-desc reveal">
+          BSc IT graduate and Frontend Developer crafting clean, responsive, and user-focused web experiences. I turn ideas into elegant digital products with modern HTML, CSS, and JavaScript.
+        </p>
+        <div class="hero-buttons reveal">
+          <a href="#projects" class="btn btn-primary">
+            <span>View Projects</span>
+            <i class="fa-solid fa-arrow-down"></i>
+          </a>
+          <a href="assets/resume.pdf" class="btn btn-outline" download>
+            <i class="fa-solid fa-download"></i>
+            <span>Download Resume</span>
+          </a>
+        </div>
+        <div class="hero-social reveal">
+          <a href="https://github.com/aaranvhora" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/aaranvhora" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+        </div>
+      </div>
+      <a href="#about" class="hero-scroll" aria-label="Scroll down">
+        <span class="hero-scroll-wheel"></span>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Building the Web, One Line at a Time</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <div class="about-image-frame">
+              <img src="assets/image.jpeg" alt="Aaran Vhora" onerror="this.src='assets/profile.svg';" />
+              <div class="about-image-placeholder" style="display:none;">
+                <i class="fa-solid fa-user"></i>
+                <span>Profile Photo</span>
+              </div>
+              <div class="about-image-glow"></div>
+            </div>
+            <div class="about-stats">
+              <div class="stat-card">
+                <span class="stat-number" data-count="7">0</span>+
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat-card">
+                <span class="stat-number" data-count="5">0</span>+
+                <span class="stat-label">Certifications</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-content reveal">
+            <p class="about-lead">
+              I'm a passionate <strong>BSc Information Technology</strong> graduate from LJ University with a strong focus on <strong>frontend development</strong> and software engineering principles.
+            </p>
+            <p>
+              I love transforming complex problems into intuitive, beautiful interfaces. My journey spans from foundational programming to building full responsive websites — always learning, always shipping.
+            </p>
+            <p>
+              I work confidently with <strong>HTML5</strong>, <strong>CSS3</strong>, <strong>JavaScript</strong>, <strong>Python</strong>, and <strong>database systems</strong>, combining clean code with thoughtful UX to deliver recruiter-ready results.
+            </p>
+            <ul class="about-highlights">
+              <li><i class="fa-solid fa-check"></i> Responsive & accessible UI design</li>
+              <li><i class="fa-solid fa-check"></i> Performance-focused development</li>
+              <li><i class="fa-solid fa-check"></i> Version control with Git & GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section education" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Education</span>
+          <h2 class="section-title">Academic Journey</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-card reveal">
+            <div class="timeline-marker"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2023 – 2026 · Graduated</span>
+              <h3>LJ University</h3>
+              <p class="timeline-degree">Bachelor of Science in Information Technology</p>
+              <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Ahmedabad</span>
+            </div>
+          </article>
+          <article class="timeline-card reveal">
+            <div class="timeline-marker"><i class="fa-solid fa-school"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-period">9th – 12th</span>
+              <h3>Pranam Higher Secondary School</h3>
+              <p class="timeline-degree">Higher Secondary Education</p>
+              <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Ahmedabad</span>
+            </div>
+          </article>
+          <article class="timeline-card reveal">
+            <div class="timeline-marker"><i class="fa-solid fa-book"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-period">7th – 8th</span>
+              <h3>Navrang School</h3>
+              <p class="timeline-degree">Middle School Education</p>
+              <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Kalol</span>
+            </div>
+          </article>
+          <article class="timeline-card reveal">
+            <div class="timeline-marker"><i class="fa-solid fa-book-open"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-period">3rd – 6th</span>
+              <h3>Bharat High School</h3>
+              <p class="timeline-degree">Secondary Education</p>
+              <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Kalol</span>
+            </div>
+          </article>
+          <article class="timeline-card reveal">
+            <div class="timeline-marker"><i class="fa-solid fa-child"></i></div>
+            <div class="timeline-content">
+              <span class="timeline-period">Jr. KG – 2nd</span>
+              <h3>The New Navrang School</h3>
+              <p class="timeline-degree">Primary Education</p>
+              <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Ahmedabad</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">Technical Expertise</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal" data-skill="95">
+            <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+            <h3>HTML5</h3>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+            <span class="skill-percent">95%</span>
+          </div>
+          <div class="skill-card reveal" data-skill="90">
+            <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+            <h3>CSS3</h3>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-card reveal" data-skill="85">
+            <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+            <h3>JavaScript</h3>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="skill-card reveal" data-skill="80">
+            <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+            <h3>Python</h3>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-card reveal" data-skill="75">
+            <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+            <h3>Database Systems</h3>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+            <span class="skill-percent">75%</span>
+          </div>
+          <div class="skill-card reveal" data-skill="88">
+            <div class="skill-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h3>Responsive Web Design</h3>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+            <span class="skill-percent">88%</span>
+          </div>
+          <div class="skill-card reveal" data-skill="82">
+            <div class="skill-icon"><i class="fa-brands fa-git-alt"></i></div>
+            <h3>Git & GitHub</h3>
+            <div class="skill-bar"><span class="skill-fill"></span></div>
+            <span class="skill-percent">82%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section certifications" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Certifications</span>
+          <h2 class="section-title">Credentials & Learning</h2>
+        </div>
+        <div class="certs-grid">
+          <article class="cert-card reveal">
+            <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Introduction to Cybersecurity Essentials</h3>
+            <span class="cert-badge">Cisco</span>
+          </article>
+          <article class="cert-card reveal">
+            <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+            <h3>Google SEO Fundamentals</h3>
+            <span class="cert-badge">Google</span>
+          </article>
+          <article class="cert-card reveal">
+            <div class="cert-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>Foundations of Digital Marketing and E-commerce</h3>
+            <span class="cert-badge">Google</span>
+          </article>
+          <article class="cert-card reveal">
+            <div class="cert-icon"><i class="fa-solid fa-bullhorn"></i></div>
+            <h3>Attract and Engage Customers with Digital Marketing</h3>
+            <span class="cert-badge">Google</span>
+          </article>
+          <article class="cert-card reveal">
+            <div class="cert-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+            <h3>Make the Sale: Build, Launch, and Manage E-commerce Stores</h3>
+            <span class="cert-badge">Google</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">A selection of web projects showcasing design, responsiveness, and clean code.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-image" style="--project-hue: 280;" data-title="TasteFusion">
+            </div>
+            <div class="project-body">
+              <h3>TasteFusion</h3>
+              <p>Modern restaurant & food delivery landing page with menu showcase and responsive layout.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/aaraanvhora/TasteFusion" class="btn btn-sm btn-primary"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+          
+          <article class="project-card reveal">
+            <div class="project-image" style="--project-hue: 340;" data-title="Podcast Hub">
+            </div>
+            <div class="project-body">
+              <h3>Podcast Hub</h3>
+              <p>Podcast discovery platform with episode listings, audio player UI, and category filters.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/aaraanvhora/Podcast-Hub" class="btn btn-sm btn-primary"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+         
+          
+          <article class="project-card reveal">
+            <div class="project-image" style="--project-hue: 25;" data-title="Coffee">
+            </div>
+            <div class="project-body">
+              <h3>Coffee Website</h3>
+              <p>Warm, inviting café website with menu sections, hero imagery, and brand storytelling.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/aaraanvhora/CoffeeWebsite" class="btn btn-sm btn-primary"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-image" style="--project-hue: 120;" data-title="Campus OLX">
+            </div>
+            <div class="project-body">
+              <h3>Campus OLX</h3>
+              <p>Campus marketplace for buying and selling items within the campus community, with listing cards.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JS</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/aaraanvhora/Campusolx" class="btn btn-sm btn-primary"><i class="fa-brands fa-github"></i> GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Let's Work Together</h2>
+          <p class="section-subtitle">Have a project in mind or want to connect? I'd love to hear from you.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a href="tel:+919726117488" class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">9726117488</span>
+              </div>
+            </a>
+            <a href="mailto:aaranvhora2080@gmail.com" class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">aaranvhora2080@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/aaranvhora" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/aaranvhora</span>
+              </div>
+            </a>
+            <a href="https://github.com/aaranvhora" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/aaranvhora</span>
+              </div>
+            </a>
+          </div>
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="footer-logo">Aaran<span class="logo-dot">.</span></a>
+      <div class="footer-social">
+        <a href="https://github.com/aaranvhora" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/aaranvhora" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:aaranvhora2080@gmail.com" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Aaran Vhora. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
